@@ -1,0 +1,26 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opendb
+*.db
+*.VC.db
+*.opensdf
+*.sdf
+
+# JetBrains Rider
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
