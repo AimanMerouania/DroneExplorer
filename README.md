@@ -1,12 +1,12 @@
 # Drone Explorer - Exercice Technique Unreal Engine
 
-Ce projet a été réalisé dans le cadre d'un exercice technique pour une candidature en alternance. Il s'agit d'un projet Unreal Engine 5.7.4, développé en C++, permettant de contrôler un drone dans un environnement généré de manière procédurale.
+Ce projet a été réalisé dans le cadre d'un exercice technique pour une candidature en alternance. Il s'agit d'un projet Unreal Engine 5.7.4, développé en C++, permettant de contrôler un drone dans un décor créé par le code au démarrage.
 
 ## Choix Techniques
 
 *   **Langage :** C++. Le choix du C++ permet d'avoir un contrôle total sur les performances, l'architecture et la logique de l'application, démontrant une maîtrise des fondations d'Unreal Engine.
 *   **Système d'Input :** Utilisation exclusive du système **Enhanced Input**, défini programmatiquement en C++. C'est le standard moderne sur UE5. La configuration programmatique permet d'avoir un projet entièrement auto-contenu dans le code source, évitant la dépendance à des assets binaires pour les Inputs.
-*   **Environnement Procédural :** L'environnement (sol et obstacles) est généré dynamiquement au démarrage par le `DroneExplorerGameMode`.
+*   **Décor créé par le code :** Le sol et les obstacles sont placés au démarrage par le `DroneExplorerGameMode`, à des positions fixes.
     *   *Raisonnement :* Cela garantit que le projet fonctionne immédiatement "out of the box" sans nécessiter le chargement d'une carte spécifique (`.umap`). Les fichiers `.umap` étant des binaires, cela allège considérablement le dépôt Git et simplifie la revue de code.
 *   **Architecture du Drone (`ADronePawn`) :**
     *   Composants standards : `USphereComponent` (collision), `UStaticMeshComponent` (corps et hélices), `USpringArmComponent` / `UCameraComponent` (caméra de suivi avec lag pour la fluidité), `UPointLightComponent` (éclairage).
@@ -15,7 +15,7 @@ Ce projet a été réalisé dans le cadre d'un exercice technique pour une candi
 
 ## Contrôles
 
-*   **Z, Q, S, D** (ou **W, A, S, D**) : Déplacement horizontal (Avant, Arrière, Gauche, Droite).
+*   **W, A, S, D** : Déplacement horizontal (Avant, Arrière, Gauche, Droite).
 *   **Souris** : Orientation de la caméra.
 *   **Espace** : Prendre de l'altitude.
 *   **Ctrl Gauche** : Perdre de l'altitude.
